@@ -82,6 +82,7 @@ An interactive dashboard designed to monitor project performance, budget allocat
 ### 5. VinFast Indonesia – Customer Sentiment Analysis Dashboard
 
 <img width="1782" height="995" alt="673119677-69a173ae-d8b2-4e38-85dc-9ac687847891 (1)" src="https://github.com/user-attachments/assets/299e8edf-591c-4062-9f65-9ab22b09a8cf" />
+<img width="1782" height="998" alt="673119794-bfa244cd-8fad-4a38-97ba-dc50459772b1" src="https://github.com/user-attachments/assets/77a83532-c98f-46a4-a04c-2c33d49fe671" />
 
 ### VinFast Indonesia – Customer Sentiment Analysis Dashboard
 
